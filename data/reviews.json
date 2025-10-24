@@ -1,0 +1,33 @@
+{
+  "google_rating": "4.9/5",
+  "total_reviews": "100+",
+  "source": "Google Maps and Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Some of the best coffee in Berlin, made with locally roasted beans and brewed to perfection. The atmosphere is warm and welcoming.",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "Exceptional coffee and pastries. The soft, buttery croissants and pain au chocolat are simply amazing. Great service and friendly staff.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "A hidden gem served from a small window on a quiet street. The pistachio maritozzo is to die for! Prices are extremely fair for the quality you get.",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Excellent coffee - 4.9/5 rating",
+    "Locally roasted specialty beans",
+    "Homemade pastries and cookies",
+    "Warm, friendly service",
+    "Fair pricing",
+    "Perfect for breakfast and coffee"
+  ]
+}

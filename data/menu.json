@@ -1,0 +1,65 @@
+{
+  "coffee": [
+    {
+      "name": "Cappuccino",
+      "description": "Perfectly brewed with locally roasted beans",
+      "specialty": true
+    },
+    {
+      "name": "Espresso",
+      "description": "Rich and smooth specialty coffee"
+    },
+    {
+      "name": "Latte",
+      "description": "Creamy and expertly crafted"
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "Single origin, brewed to perfection"
+    }
+  ],
+  "pastries": [
+    {
+      "name": "Croissant",
+      "description": "Soft, buttery, and freshly baked",
+      "specialty": true
+    },
+    {
+      "name": "Pain au Chocolat",
+      "description": "Crispy layers with rich chocolate",
+      "specialty": true
+    },
+    {
+      "name": "Pistachio Maritozzo",
+      "description": "Soft Roman bun filled with cream and topped with crushed pistachios",
+      "specialty": true,
+      "signature": true
+    },
+    {
+      "name": "Berliner",
+      "description": "Traditional German filled pastry"
+    },
+    {
+      "name": "Homemade Cookies",
+      "description": "Fresh baked daily",
+      "specialty": true
+    },
+    {
+      "name": "Biscuits",
+      "description": "Artisan selection"
+    }
+  ],
+  "drinks": [
+    {
+      "name": "Fresh Smoothies",
+      "description": "Refreshing and healthy blends"
+    }
+  ],
+  "specialties": [
+    "Locally roasted coffee beans",
+    "Homemade pastries baked fresh daily",
+    "Signature Pistachio Maritozzo",
+    "Window service with outdoor seating",
+    "Perfect for breakfast and coffee breaks"
+  ]
+}
